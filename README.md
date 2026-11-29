@@ -7,4 +7,4 @@ Ask us questions through the Issues tab.
 ## Learning Goals
 - Learn more about GitHub.
 - Understand merge conflicts.
-- Improve our teamwork.
+- Improve our coding skills and teamwork.
