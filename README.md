@@ -1,16 +1,27 @@
-# team-readme
-# RJay's Team
+# RJ and Daren's Team
+
+## Table of Contents
+- [About](#about)
+- [Members](#members)
+- [Meeting Schedule](#meeting-schedule)
+- [Tools We Use](#tools-we-use)
+- [Contact](#contact)
+- [Learning Goals](#learning-goals)
+
 ## About
 We are taking Computer Science under Grade 9 Potassium, taught by Sir Kyle.
+
 ## Members
 | Name | Role | GitHub Username |
 |---|---|---|
 | Rhys Juver M. Wite | Student A | [rjmwite30-ops](https://github.com/rjmwite30-ops) |
 | Daren Abayomi P. Carolino | Student B | [DarenCarolino](https://github.com/DarenCarolino) |
+
 ## Tools We Use
 - GitHub
 - Visual Studio Code
 - Google Docs
+
 ## Meeting Schedule
 | Day | Time |
 |---|---|
@@ -18,8 +29,10 @@ We are taking Computer Science under Grade 9 Potassium, taught by Sir Kyle.
 | Tuesday | 1:35 PM |
 | Wednesday | 4:20 PM |
 | Thursday | 4:20 PM |
+
 ## Contact
 Ask us questions through the Issues tab.
+
 ## Learning Goals
 - Learn more about GitHub.
 - Understand merge conflicts.
