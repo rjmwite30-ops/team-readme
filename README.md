@@ -11,6 +11,13 @@ We are taking Computer Science under Grade 9 Potassium, taught by Sir Kyle.
 - GitHub
 - Visual Studio Code
 - Google Docs
+## Meeting Schedule
+| Day | Time |
+|---|---|
+| Monday | 1:35 PM |
+| Tuesday | 1:35 PM |
+| Wednesday | 4:20 PM |
+| Thursday | 4:20 PM |
 ## Contact
 Ask us questions through the Issues tab.
 ## Learning Goals
