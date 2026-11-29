@@ -1,7 +1,7 @@
 # team-readme
 # RJay's Team
 ## About
-We are Pisay students in Grade 9.
+We are Pisay students in Grade 9 .
 ## Members
 | Name | Role | GitHub Username |
 |---|---|---|
