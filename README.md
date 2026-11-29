@@ -34,7 +34,7 @@ We are taking Computer Science under Grade 9 Potassium, taught by Sir Kyle.
 Ask us questions through the Issues tab.
 
 ## Learning Goals
-- Learn more about GitHub.
+- Learn more about **GitHub**.
 - Understand merge conflicts.
 - Improve our coding skills and teamwork.
 
