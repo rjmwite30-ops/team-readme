@@ -1,7 +1,7 @@
 # team-readme
 # RJay's Team
 ## About
-We are taking Computer Science under Section Potassium, taught by Sir Kyle.
+We are taking Computer Science under Grade 9 Potassium, taught by Sir Kyle.
 ## Members
 | Name | Role | GitHub Username |
 |---|---|---|
